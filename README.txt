@@ -1,0 +1,1 @@
+Open index.html. Edit assets/js/site-config.js and paste your YouTube URL inside the empty quotes after youtubeUrl. Save and refresh. Enable embedding in YouTube. For playback test over HTTPS or localhost, since file previews may lack a referrer. All 11 readers are included. Publish the books folder along with the site. Contact uses your email app.
